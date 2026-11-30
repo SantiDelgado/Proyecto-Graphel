@@ -1,0 +1,162 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.encabezado {
+    background-color: #24282b;
+    height: 80px;
+    border-bottom: 4px solid #1293d4;
+    color: white;
+}
+
+.contenedor-menu {
+    width: 80%;
+    margin: 0 auto;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.azul {
+    color: #1293d4;
+}
+
+.encabezado ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 25px;
+}
+
+.encabezado a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.encabezado a.activo {
+    color: #1293d4;
+    font-weight: bold;
+}
+
+.encabezado a:hover {
+    color: #1293d4;
+}
+
+.banner {
+    background-image: url('../assets/cabecera.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.contenedor-banner {
+    width: 70%;
+}
+
+.banner h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+    margin: 0;
+}
+
+.boletin {
+    background-color: #24282b;
+    height: 90px;
+    color: white;
+}
+
+.contenedor-boletin {
+    width: 80%;
+    margin: 0 auto;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boletin h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.boletin input {
+    padding: 10px;
+    width: 250px;
+    border: none;
+}
+
+.boletin button {
+    padding: 10px 20px;
+    background-color: #e8491d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.cajas {
+    background-color: #f4f4f4;
+    padding: 40px 0;
+}
+
+.contenedor-cajas {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.caja {
+    width: 30%;
+    text-align: center;
+}
+
+.caja img {
+    width: 90px;
+}
+
+.caja h3 {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.caja p {
+    font-size: 14px;
+    color: #333333;
+    line-height: 1.5;
+}
+
+.pie {
+    background-color: #1293d4;
+    height: 80px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+
+.pie p {
+    margin: 0;
+}
