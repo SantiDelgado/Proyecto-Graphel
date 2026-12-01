@@ -162,7 +162,6 @@ body {
 }
 
 
-
 /*-------- segunda pagina--------*/
 
 .principal {
@@ -244,6 +243,42 @@ body {
 
 .tarjeta-servicio p {
     margin: 5px 0;
+}
+
+
+/*-------- cuarta pagina--------*/
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario-contacto label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333333;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #cccccc;
+    font-family: Arial, sans-serif;
+}
+
+.formulario-contacto button {
+    background-color: #e8491d;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.imagen-mapa {
+    width: 100%;
+    margin-top: 15px;
 }
 
 
